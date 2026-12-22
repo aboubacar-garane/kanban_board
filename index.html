@@ -5,8 +5,82 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="This is a Kanban Board for task management">
     <title>Kanban Board</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <header class="kanban-header">
+        <div class="kanban-header title">
+            <i class="fa-solid fa-list-check" aria-hidden="true"></i>
+            <h1>Kanban Board</h1>
+        </div>
+        <form class="kanban-form" action="">
+            <input type="text" placeholder="Add a task.." required>
+            <select name="priority" id="" required>
+                <option value="" disabled selected>-- Select Priority --</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+            <button type="submit">Add Task</button>
+        </form>
+    </header>
+    <main>
+        <section>
+            <header class="section-header">
+                <h2>To Do (<span>7</span>)</h2>
+            </header>
+            <div class="section-cards">
+                <article class="card">
+                    <h3 class="card-title">Learn React JS</h3>
+                    <div class="card-details">
+                        <span class="priority-badge">High</span>
+                        <span class="due-date">
+                            <i class="fa-regular fa-calendar-check"></i>
+                            <time class="due-date" datetime="2026-12-31">Dec 31, 2026</time>
+                        </span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <header class="section-header">
+                <h2>In Progress (<span>5</span>)</h2>
+            </header>
+            <div class="section-cards">
+                <article class="card">
+                    <h3 class="card-title">Master Rest APIs developpement</h3>
+                    <div class="card-details">
+                        <span class="priority-badge">Medium</span>
+                        <span class="due-date">
+                            <i class="fa-regular fa-calendar-check"></i>
+                            <time class="due-date" datetime="2027-01-15">Jan 15, 2027</time>
+                        </span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <header class="section-header">
+                <h2>Done (<span>4</span>)</h2>
+            </header>
+            <div class="section-cards">
+                <article class="card">
+                    <h3 class="card-title">Learn Docker</h3>
+                    <div class="card-details">
+                        <span class="priority-badge">Low</span>
+                        <span class="due-date">
+                            <i class="fa-regular fa-calendar-check"></i>
+                            <time class="due-date" datetime="2027-02-17">Feb 17, 2027</time>
+                        </span>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
