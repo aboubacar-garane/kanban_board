@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+:root {
+    /* Main colors */
+    --text-priority-low: #10b981;
+    --text-priority-medium: #ef4444;
+    --text-priority-high: #ef4444;
+    --text-due-date: #64748b;
+
+    /* Background colors */
+    --bg-body: #1ea1a127;
+    --bg-header: #1EA1A1;
+    --bg-priority-low: #d1fae5;
+    --bg-priority-medium: #fef3c7;
+    --bg-priority-heigh: #fee2e2;
+    --bg-due-date: #f1f5f9;
+    --bg-board: #f1f5f9;
+    --bg-column: #e2e8f0;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f8fafc;
+    --bg-button: #16a34a;
+
+    /* Texts colors */
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #94a3b8;
+
+    /* Borders and Shadows */
+    --border-color: #cbd5e1;
+    --shadow-card: 0 2px 4px rgba(15, 23, 42, 0.06);
+
+    /* Due dates */
+    --due-date: #475569;
+    --due-date-bg: #f1f5f9;
+    --due-date-overdue: #dc2626;
+    --due-date-overdue-bg: #fee2e2;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto Slab", Helvetica, sans-serif;
+    background-color: var(--bg-body);
+}
+
+i {
+    font-size: 24px;
+}
+
+
+/* Styling header */
+.kanban-header .title {
+    background-color: var(--bg-header);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    color: #fff;
+}
+
+.kanban-form {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 1.5rem 0.3rem;
+    gap: 15px;
+    background-color: #fff;
+    padding: 12px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    box-shadow: var(--shadow-card);
+}
+
+.kanban-form input {
+    outline: none;
+    border: 1px solid #cbd5e1;
+    width: 300px;
+    border-radius: 7px;
+    padding: 8px 15px;
+    font-size: 0.95rem;
+}
+
+.kanban-form select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    font-size: 0.95rem;
+    color: #1f2937;
+    background-color: #fff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%236b7280' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    width: 300px;
+    height: 2.25rem;
+    padding: 0 36px 0 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    outline: none;
+    cursor: pointer;
+}
+.kanban-form select:focus {
+    border-color: var(--bg-header);
+}
+
+.kanban-form input:focus {
+    border-color: var(--bg-header);
+}
+
+.kanban-form button {
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #fff;
+    background-color: var(--bg-button);
+    padding: 10px 18px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(22, 163, 74, 0.2);
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.kanban-form button:hover {
+    background-color: #15803d;
+    box-shadow: 0 4px 10px rgba(22, 163, 74, 0.3);
+}
+
+.kanban-form button:active {
+    transform: scale(0.97);
+}
+
+.kanban-form button:focus-visible {
+    outline: 2px solid rgba(22, 163, 74, 0.4);
+    outline-offset: 2px;
+}
+
+
+/* Styling the board */
+main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    background-color: var(--bg-board);
+    padding: 24px;
+}
+
+.main-section {
+    background-color: var(--bg-column);
+    padding: 24px;
+    border-radius: 7px;
+}
+
+.section-header {
+    font-weight: 900;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    color: var(--bg-header);
+}
+
+.section-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.section-cards .card {
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+
+    background-color: var(--bg-card);
+    padding: 15px 25px;
+    border: none;
+    border-radius: 7px;
+}
+
+.section-cards .card .card-title {
+    color: var(--text-primary);
+}
+
+.section-cards .card-details {
+    margin-top: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    color: var(--text-secondary);
+}
+
+.section-cards .card-details .priority-high {
+    background-color: var(--bg-priority-heigh);
+    padding: 5px 10px;
+    border-radius: 7px;
+}
+
+.section-cards .card-details .priority-medium {
+    background-color: var(--bg-priority-medium);
+    padding: 5px 10px;
+    border-radius: 7px;
+}
+
+.section-cards .card-details .priority-low {
+    background-color: var(--bg-priority-low);
+    padding: 5px 10px;
+    border-radius: 7px;
+}
+
+.section-cards .card-details .due-date {
+    background-color: var(--bg-due-date);
+    display: flex;;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 7px;
+}
