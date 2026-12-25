@@ -1,5 +1,3 @@
-:::writing{variant="document" id="73182"}
-
 # TaskFlow: Collaborative Sprint & Kanban Workspace
 
 A simple and progressively enhanced Kanban task management application developed as part of my **remote Web Development Internship at SkillMe**.
@@ -8,9 +6,9 @@ TaskFlow is designed to help users organize tasks across three workflow stages: 
 
 ## Project Preview
 
-![TaskFlow Kanban Board Preview](screenshots/kanban-Board-1.png)
-![TaskFlow Kanban Board Preview](screenshots/kanban-Board-2.png)
-![TaskFlow Kanban Board Preview](screenshots/kanban-Board-3.jpg)
+![TaskFlow Kanban Board Preview](screenshots/Kanban-Board-1.png)
+![TaskFlow Kanban Board Preview](screenshots/Kanban-Board-2.png)
+![TaskFlow Kanban Board Preview](screenshots/Kanban-Board-3.jpg)
 
 ## Internship Information
 
@@ -146,4 +144,3 @@ Web Development Intern at SkillMe
 ---
 
 _Developed as part of the SkillMe Remote Web Development Internship Program._
-:::
